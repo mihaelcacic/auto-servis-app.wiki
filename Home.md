@@ -1,1 +1,11 @@
-Welcome to the auto-servis-app wiki!
+# Programsko inženjerstvo ak. god 2025./2026
+
+## Sveučilište u Zagrebu
+
+## Fakultet elektrotehnike i računarstva
+
+# Aplikacija za autoservis
+
+Tim: <TG05.2>
+
+Ime tima: Havana
