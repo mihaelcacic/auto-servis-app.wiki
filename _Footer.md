@@ -1,2 +1,1 @@
-Grupa G05.2
-Ime tima: Havana
+Grupa G05.2, Havana
