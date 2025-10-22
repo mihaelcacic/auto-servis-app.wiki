@@ -6,6 +6,6 @@
 
 # Aplikacija za autoservis
 
-Tim: <TG05.2>
+### Tim: <TG05.2>
 
-Ime tima: Havana
+### Ime tima: Havana
