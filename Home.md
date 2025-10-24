@@ -10,6 +10,6 @@
 
 ### Ime tima: Havana
 
-### Nastavnik: Miljenko Krhen
+Nastavnik: Miljenko Krhen
 
-### Asistent: Karlo Bašić
+Asistent: Karlo Bašić
