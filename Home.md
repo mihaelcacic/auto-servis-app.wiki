@@ -9,3 +9,7 @@
 ### Tim: <TG05.2>
 
 ### Ime tima: Havana
+
+### Nastavnik: Miljenko Krhen
+
+### Asistent: Karlo Bašić
