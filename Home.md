@@ -4,7 +4,7 @@
 
 ## Fakultet elektrotehnike i računarstva
 
-# Aplikacija za autoservis
+# AutomatKlub - Aplikacija za autoservis
 
 ### Tim: <TG05.2>
 
