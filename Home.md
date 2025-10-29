@@ -4,7 +4,7 @@
 
 ## Fakultet elektrotehnike i računarstva
 
-# AutomatKlub - Aplikacija za autoservis
+# Škoda Autoservis - Pouzdana aplikacija za autoservis
 
 ### Tim: <TG05.2>
 
