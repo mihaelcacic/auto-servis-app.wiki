@@ -46,9 +46,9 @@
 - Prisustvovali: I. Klobučar, A. Valec, M. Čačić, M. Volf, K. Vranješ   
 - Teme sastanka:
 
-> Revizija dosad napisanog koda
-> Rasprava o slanju E - maila korisniku
-> Rasprava koji program koristiti za deploy - odabran Render
+> Revizija dosad napisanog koda   
+> Rasprava o slanju E - maila korisniku   
+> Rasprava koji program koristiti za deploy - odabran Render   
 
 5. sastanak
 
