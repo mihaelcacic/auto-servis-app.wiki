@@ -7,8 +7,10 @@
 - Teme sastanka:
 
 > Podjela uloga na projektu
-> > Frontend: K. Vranješ, F. Vučković 
+> > Frontend: K. Vranješ, F. Vučković
+
 > > Backend: A. Valec, M. Volf, I. Klobučar
+
 > > Baza: L. Vesić  
 > > Dokumentacija: M. Čačić 
 > Uspostava komunikacije
