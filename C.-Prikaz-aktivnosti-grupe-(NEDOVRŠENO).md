@@ -80,6 +80,31 @@
 
 | Aktivnost | Antonio Valec | Ivan Klobučar | Leon Vesić | Mihael Čačić | Filip Vučković | Mark Volf |
 | --------- | ------------- | ------------- | ---------- | ------------ | -------------- | --------- |
+| Upravljanje projektom |               |               |            |              |                |           |
+| Opis projektnog zadatka |               |               |            |              |                |           |
+| Funkcionalni zahtjevi |               |               |            |              |                |           |
+| Opis pojedinih obrazaca |               |               |            |              |                |           |
+| Dijagram obrazaca |               |               |            |              |                |           |
+| Sekvencijski dijagrami |               |               |            |              |                |           |
+| Opis ostalih zahtjeva |               |               |            |              |                |           |
+| Arhitektura i dizajn sustava |               |               |            |              |                |           |
+| Baza podataka |               |               |            |              |                |           |
+| Dijagram razreda |               |               |            |              |                |           |
+| Dijagram stanja |               |               |            |              |                |           |
+| Dijagram aktivnosti |               |               |            |              |                |           |
+| Dijagram komponenti |               |               |            |              |                |           |
+| Korištene tehnologije i alati |               |               |            |              |                |           |
+| Ispitivanje programskog rješenja |               |               |            |              |                |           |
+| Dijagram razmještaja |               |               |            |              |                |           |
+| Upute za puštanje u pogon |               |               |            |              |                |           |
+| Dnevnik sastajanja |               |               |            |              |                |           |
+| Zaključak i budući rad |               |               |            |              |                |           |
+| Popis literature |               |               |            |              |                |           |
+| Spajanje s bazom podataka |               |               |            |              |                |           |
+| Izrada prezentacije |               |               |            |              |                |           |
+| Frontend |               |               |            |              |                |           |
+| Backend |               |               |            |              |                |           |
+| Puštanje aplikacija u pogon |               |               |            |              |                |           |
 
 
 
