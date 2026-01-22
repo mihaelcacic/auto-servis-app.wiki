@@ -62,3 +62,28 @@
 > Rasprava o novogodišnjim odlukama    
 > Dovršavanje aplikacije      
 > Rasprava o deployu aplikacije - M. Volf je argumentirano zaključio raspravu (Mr. Right)    
+
+
+# Plan rada
+
+1. ciklus:   
+
+[graf]   
+
+2. ciklus:   
+
+[graf]
+
+---
+
+# Tablica aktivnosti
+
+| Aktivnost | Antonio Valec | Ivan Klobučar | Leon Vesić | Mihael Čačić | Filip Vučković | Mark Volf |
+| --------- | ------------- | ------------- | ---------- | ------------ | -------------- | --------- |
+
+
+
+# Dijagram pregleda promjena
+
+<img alt="{132370A0-51E1-47F6-A45C-0A857FBC8CFA}" src="https://github.com/user-attachments/assets/18928f98-4db1-4f35-a344-0ab698730479" />
+
