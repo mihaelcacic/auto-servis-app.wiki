@@ -4,7 +4,7 @@
 
 ## Fakultet elektrotehnike i računarstva
 
-# Škoda Autoservis - Pouzdana aplikacija za autoservis
+# Bregmotors - Pouzdana aplikacija za autoservis
 
 ### Tim: <TG05.2>
 
