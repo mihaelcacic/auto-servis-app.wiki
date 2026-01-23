@@ -13,17 +13,17 @@
 
 > > Baza: L. Vesić  
 > > Dokumentacija: M. Čačić 
-> Uspostava komunikacije
-> > Napravljena WhatsApp grupa
+> Uspostava komunikacije    
+> > Napravljena WhatsApp grupa   
+> Funkcionalni i nefunkcionalni zahtjevi  
 
 2. sastanak
 
 - Datum 22.10.2025.
 - Prisustvovali: Svi članovi tima
 - Teme sastanka: 
-
-> Uspostavljanje funkcionalnih i nefunkcionalnih zahtjeva   
-> > Analiza zahtjeva i README.md   
+  
+> Analiza zahtjeva i README.md   
 > > Podjela zadataka   
 > > Kreacija baze   
 
@@ -77,11 +77,12 @@
 
 1. ciklus:   
 
-[graf]   
+<img alt="{37C69FC9-0707-4E50-BBD5-2C417CD440C8}" src="https://github.com/user-attachments/assets/02e6e489-f80c-4bea-af71-cabaa8d1f266" />
 
 2. ciklus:   
 
-[graf]
+<img alt="{C6A08DA1-0CE6-47A2-A841-DAEB2F11FCED}" src="https://github.com/user-attachments/assets/bf50673d-3902-454a-a404-74d3a5bfb8b3" />
+
 
 ---
 
