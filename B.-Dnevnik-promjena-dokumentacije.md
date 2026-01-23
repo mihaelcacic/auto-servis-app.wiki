@@ -12,3 +12,6 @@
 | 0.9  | Opisana tehnologija za implementaciju aplikacije | Filip Vučković | 16.01.2026. |
 | 1.0  | Literatura i dodatni linkovi | Mihael Čačić | 16.01.2026. |
 | 1.1  | Dovršene upute za puštanje u pogon | Mark Volf | 16.01.2026. |
+| 1.2  | Dodani dijagrami aktivnosti | Mihael Čačić | 22.1.2026. |
+| 1.3  | Napisan zaključak | Mihael Čačić | 23.1.2026 |
+
