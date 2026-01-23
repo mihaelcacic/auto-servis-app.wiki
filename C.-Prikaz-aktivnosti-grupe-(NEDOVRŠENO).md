@@ -35,8 +35,8 @@
 - Prisustvovali: M. Volf, M. Čačić, I. Klobučar, A. Valec, L. Vesić, K. Vranješ 
 - Teme sastanka:
 
-> Rasprava o arhitekturi sustava
-> Prikaz napravljenih sekvencijskih dijagrama
+> Rasprava o arhitekturi sustava    
+> Prikaz napravljenih sekvencijskih dijagrama   
 
 4. sastanak 
 
