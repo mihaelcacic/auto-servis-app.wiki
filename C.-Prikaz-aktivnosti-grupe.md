@@ -90,7 +90,7 @@
 
 | Aktivnost | Antonio Valec | Ivan Klobučar | Leon Vesić | Mihael Čačić | Filip Vučković | Mark Volf | Kristian Vranješ |
 | --------- | ------------- | ------------- | ---------- | ------------ | -------------- | --------- | --------- |
-| Upravljanje projektom |       13       |       10        |      5      |       11       |        4        |     7      |      10     |
+| Upravljanje projektom |       12       |       10        |      5      |       11       |        4        |     7      |      10     |
 | Opis projektnog zadatka |               |               |            |       2       |                |           |            |
 | Funkcionalni zahtjevi |               |               |            |       3       |                |           |              |
 | Opis pojedinih obrazaca |               |               |            |       4       |                |           |            |
@@ -113,8 +113,8 @@
 | Spajanje s bazom podataka |       10        |               |            |              |                |    15       |           |
 | Izrada prezentacije |               |               |            |              |       5         |           |            |
 | Frontend |               |               |            |      3        |        15        |           |     60      |
-| Backend |        60       |       45        |            |              |                |           |          |
-| Puštanje aplikacija u pogon |       30        |               |            |              |                |      35      |           |
+| Backend |        50       |       45        |            |              |                |           |          |
+| Puštanje aplikacija u pogon |       15        |               |            |              |                |      35      |           |
 
 
 
