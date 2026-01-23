@@ -2,7 +2,7 @@
 
 1. sastanak
 
-- Datum: 15.11.2025.
+- Datum: 15.10.2025.
 - Prisustvovali: Svi članovi tima
 - Teme sastanka:
 
@@ -18,7 +18,7 @@
 
 2. sastanak
 
-- Datum 22.11.2025.
+- Datum 22.10.2025.
 - Prisustvovali: Svi članovi tima
 - Teme sastanka: 
 
@@ -31,6 +31,15 @@
 
 3. sastanak
 
+- Datum 10.11.2025.
+- Prisustvovali: M. Volf, M. Čačić, I. Klobučar, A. Valec, L. Vesić, K. Vranješ 
+- Teme sastanka:
+
+> Rasprava o arhitekturi sustava
+> Prikaz napravljenih sekvencijskih dijagrama
+
+4. sastanak 
+
 - Datum 01.12.2025.
 - Prisustvovali: M. Volf, M. Čačić, I. Klobučar, A. Valec, L. Vesić, K. Vranješ  
 - Teme sastanka:
@@ -42,7 +51,7 @@
 > > Baza: dovršena baza podataka  
 > > Dokumentacija: Analiziranje daljnjeg razvoja dokumentacije  
  
-4. sastanak 
+5. sastanak 
 
 - Datum: 17.12.2025.   
 - Prisustvovali: I. Klobučar, A. Valec, M. Čačić, M. Volf, K. Vranješ   
@@ -52,7 +61,7 @@
 > Rasprava o slanju E - maila korisniku   
 > Rasprava koji program koristiti za deploy - odabran Render   
 
-5. sastanak
+6. sastanak
 
 - Datum: 08.01.2026.
 - Prisustvovali: svi članovi tima
