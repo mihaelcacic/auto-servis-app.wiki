@@ -93,7 +93,7 @@
 | Opis projektnog zadatka |               |               |            |       2       |                |           |            |
 | Funkcionalni zahtjevi |               |               |            |       3       |                |           |              |
 | Opis pojedinih obrazaca |               |               |            |       4       |                |           |            |
-| Dijagram obrazaca |               |               |            |              |       4         |           |              |
+| Dijagram obrazaca |               |               |            |     1         |       4         |           |              |
 | Sekvencijski dijagrami |               |        3       |            |              |                |           |        |
 | Opis ostalih zahtjeva |               |               |            |      2        |                |           |            |
 | Arhitektura i dizajn sustava |               |       2        |     3       |       2       |                |           |            |
